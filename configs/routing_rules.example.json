@@ -1,0 +1,20 @@
+{
+  "原神": {
+    "aliases": {},
+    "same_person_markers": {},
+    "new_folder_min_score": 0.9,
+    "new_folder_container": "solo",
+    "variant_folders": [],
+    "catalog": {
+      "furina_(genshin_impact)": [
+        "charB",
+        "regionB"
+      ],
+      "nahida_(genshin_impact)": [
+        "charE",
+        "regionC"
+      ]
+    },
+    "ignore_tags": []
+  }
+}

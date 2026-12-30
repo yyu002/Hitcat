@@ -1,0 +1,70 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+datasets/
+models/
+ckpts/
+*.pt
+*.onnx
+.DS_Store
+classification_log.json
+
+# 本機圖庫索引、評估、紀錄與備份
+/backups/
+/_backups/
+/reviews/
+/eval/
+__pycache__/
+.pytest_cache/
+.tmp/
+/_tmp_publish/
+/reports/
+/logs/
+
+# 私人設定：公開版只提供 *.example.json
+/configs/*
+!/configs/*.example.json
+
+# 模型權重、特徵快取與壓縮檔
+*.pth
+*.pth.tar
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.onnx
+*.zip
+*.7z
+*.tar
+*.gz
+
+# 分類日誌與報告（可能含本機路徑）
+classification_log.json
+classification_dryrun_log.json
+分類預覽.html
+分類報告.html
+/docs/demo/index/
+/docs/demo/report/
+
+# 機密與系統檔
+.env
+.env.*
+*.pem
+*.key
+Thumbs.db
+.vscode/
+.idea/
+
+# 舊版 Colab 訓練流程：本機保留，不上傳
+/scripts/train_colab.py
+/scripts/export_onnx.py
+/notebooks/train_colab.ipynb
+/requirements-train.txt
+
+# 依賴私人圖庫資料的本機測試
+/tests/local_private/

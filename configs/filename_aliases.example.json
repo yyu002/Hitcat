@@ -1,0 +1,22 @@
+{
+  "原神": {
+    "characters": {
+      "charB": {
+        "relpath": "solo/regionB/charB",
+        "aliases": [
+          "Furina",
+          "charBJa"
+        ]
+      },
+      "charE": {
+        "relpath": "solo/regionC/charE",
+        "aliases": [
+          "Nahida"
+        ]
+      }
+    },
+    "absorbs": {},
+    "cp_sets": {},
+    "ships": {}
+  }
+}

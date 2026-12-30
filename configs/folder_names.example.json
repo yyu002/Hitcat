@@ -1,0 +1,22 @@
+{
+  "_說明": "糧倉資料夾命名。複製成 configs/folder_names.json 後，改成自己糧倉的資料夾名稱。",
+  "solo_container_names": [
+    "solo",
+    "characters",
+    "solo&cb"
+  ],
+  "solo_container_prefix": null,
+  "solo_junk_name_markers": [
+    "chibi",
+    "sticker"
+  ],
+  "new_folder_container": "solo",
+  "non_top_cp_containers": [
+    "other_cp"
+  ],
+  "group_chibi": {
+    "series": "HSR",
+    "min_people": 3,
+    "relpath": "solo/group_chibi"
+  }
+}

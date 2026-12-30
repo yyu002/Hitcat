@@ -1,0 +1,23 @@
+{
+  "原神": {
+    "folders": {
+      "範例合集": {
+        "character": "charB",
+        "solo": "charB",
+        "chibi": "char_bQ版",
+        "cp": {
+          "charB+charAn": [
+            "charB",
+            "charAn"
+          ]
+        },
+        "skip": {
+          "參考資料": "不作為分類目標"
+        }
+      }
+    },
+    "manual_tags": {
+      "charB": "furina_(genshin_impact)"
+    }
+  }
+}

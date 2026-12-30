@@ -1,0 +1,20 @@
+{
+  "原神": {
+    "characters": {
+      "WikipeTan": {
+        "relpath": "單人/示範區/WikipeTan",
+        "aliases": [
+          "Wikipe-tan",
+          "WikipeTan"
+        ]
+      },
+      "CommonsTan": {
+        "relpath": "單人/示範區/CommonsTan",
+        "aliases": [
+          "Commons-tan",
+          "CommonsTan"
+        ]
+      }
+    }
+  }
+}
